@@ -1,0 +1,48 @@
+/* Write your CSS here */
+.cards-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.card {
+  height: 140px;
+  width: 30%;
+  border-radius: 16px;
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.balance {
+  background-color: #ecfccb;
+  border: 1px solid #84cc16;
+}
+
+.income {
+  background-color: #cffafe;
+  border: 1px solid #06b6d4;
+}
+
+.expenses {
+  background-color: #ede9fe;
+  border: 1px solid #7c3aed;
+}
+
+.card-image {
+  height: 60px;
+}
+
+.card-title {
+  font-size: 16px;
+  color: #475569;
+}
+
+.card-value {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1e293b;
+}
